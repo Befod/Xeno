@@ -25,6 +25,6 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/dengxibo/sumatrapdf-plus/releases/download/v$version/Sumatra.PDF.Plus.MainProgram.zip"
+        "url": "https://github.com/dengxibo/sumatrapdf-plus/releases/download/$version/SumatraPDF-Plus.exe"
     }
 }
