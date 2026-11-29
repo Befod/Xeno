@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/Jeric-X/SyncClipboard",
     "description": "跨平台剪贴板同步方案，支持文字、图片和文件。",
-    "version": "3.3.4",
+    "version": "3.3.5",
     "license": "MIT",
-    "url": "https://github.com/Jeric-X/SyncClipboard/releases/download/v3.3.4/SyncClipboard_win_x64_portable.zip",
-    "hash": "231732e8ac116924e03121524df8c69eebe74336c003e8beb1faf30ae1bab491",
+    "url": "https://github.com/Jeric-X/SyncClipboard/releases/download/v3.3.5/SyncClipboard_win_x64_portable.zip",
+    "hash": "4ab88675d953fb0f7335670ac5e03496f032a2bd7ada17f5d5889e7fe3f4dfc3",
     "shortcuts": [
         [
             "SyncClipboard.exe",
