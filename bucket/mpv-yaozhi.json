@@ -16,10 +16,11 @@
         ]
     ],
     "checkver": {
-        "url": "https://github.com/Yaozhil/mpv-Yaozhi"
+        "url": "https://api.github.com/repos/Yaozhil/mpv-Yaozhi/releases/latest",
+        "jsonpath": "$.assets[*].name",
+        "regex": "Yaoplayer-([\\d.]+)-(\\d+)\\.7z"
     },
     "autoupdate": {
-        "url": "https://github.com/Yaozhil/mpv-Yaozhi/releases/download/mpv-Yaozhi/Yaozhi-mpv-$version.7z",
-        "extract_dir": "mpv-Yaozhi-$version"
+        "url": "https://github.com/Yaozhil/mpv-Yaozhi/releases/download/mpv-Yaozhi%EF%BC%88$version%EF%BC%89/mpv-Yaozhi-$version.7z"
     }
 }
