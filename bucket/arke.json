@@ -25,6 +25,7 @@
         "    }",
         "}"
     ],
+    "persist": "data",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/Koimsurai/Arke/releases/download/v$version/arke-$version.exe#/arke.exe",
