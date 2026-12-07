@@ -11,7 +11,7 @@
             "SPlayer Next"
         ]
     ],
-    "persist": "User Data/app-data",
+    "persist": "UserData/app-data",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v$version/SPlayer-Next-$version-x64-portable.zip"
