@@ -1,0 +1,19 @@
+{
+    "homepage": "https://github.com/SPlayer-Dev/SPlayer-Next",
+    "description": "跨平台桌面音乐播放器，支持丰富歌词与多种音频格式。",
+    "version": "1.2.1",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.1/SPlayer-Next-1.2.1-x64-portable.zip",
+    "hash": "4c029e915d0b1a15c78683f05679b3985015c8c7e9314a22725701d4f800e79c",
+    "shortcuts": [
+        [
+            "SPlayer-Next.exe",
+            "SPlayer Next"
+        ]
+    ],
+    "persist": "User Data/app-data",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v$version/SPlayer-Next-$version-x64-portable.zip"
+    }
+}
