@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/Rem0o/FanControl.Releases",
     "description": "A focused, highly customizable fan controlling software for Windows.",
-    "version": "287",
+    "version": "288",
     "license": "null",
     "url": "https://raw.githubusercontent.com/Rem0o/FanControl.Releases/master/FanControl.zip",
-    "hash": "341ae4a918cbed6ea83b0f0f7de61069226126560d00a05b003af3e0ecba842b",
+    "hash": "7f3c6a6d7b26da0f1d658d0829e5f0deea7a6b16783e8135978ea548fc86b48b",
     "bin": "FanControl.exe",
     "shortcuts": [
         [
