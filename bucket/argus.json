@@ -13,6 +13,6 @@
     ],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe"
+        "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe#/Argus.exe"
     }
 }
