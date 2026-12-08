@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/Ray-lea/Argus",
     "description": "快速、现代、信息丰富的 Windows 任务管理器",
-    "version": "0.7.0",
+    "version": "0.8.0",
     "license": "AGPL-3.0-only",
-    "url": "https://github.com/Ray-lea/Argus/releases/download/v0.7.0/Argus_0.7.0_x64.exe#/Argus.exe",
-    "hash": "aab5684c060dbc1b5c0b484f1f2ffd3f479a34a2e5abd0d725035f9f32ccd4a6",
+    "url": "https://github.com/Ray-lea/Argus/releases/download/v0.8.0/Argus_0.8.0_x64.exe",
+    "hash": "cb58ed8061b9457cd30c8088fac00eba2efef4f2d23942c8344169c26aae993b",
     "shortcuts": [
         [
             "Argus.exe",
