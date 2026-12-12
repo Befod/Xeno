@@ -3,7 +3,7 @@
     "description": "Context Menu Manager Plus 是一个强大的实用程序，它可帮助您管理 Windows 上的右键菜单，并避免第三方向你的右键菜单里塞屎",
     "version": "1.9.1",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.9.1/ContextMenuMgrPlus-1.9.1-x64-self-contained-portable.exe",
+    "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.9.1/ContextMenuMgrPlus-1.9.1-x64-self-contained-portable.exe#/ContextMenuManagerPlus.exe",
     "hash": "9805f7be77751fe02cf8ac4a14e2f489f6a60323956719ff908f3f48535f1279",
     "bin": "ContextMenuManagerPlus.exe",
     "shortcuts": [
