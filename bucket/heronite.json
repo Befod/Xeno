@@ -1,10 +1,10 @@
 {
     "homepage": "https://heronite.app",
     "description": "Every game you own in one fast native launcher: Steam, Epic Games, GOG, Amazon Games, Xbox, emulators and more.",
-    "version": "2.1.0",
+    "version": "2.2.0",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/RafaelGoulartB/Heronite/releases/download/v2.1.0/Heronite-Portable-x86_64.zip",
-    "hash": "f30d461efde9f653373f7e6d748b7ef43538c5edfa05e89e6837082de34b2643",
+    "url": "https://github.com/RafaelGoulartB/Heronite/releases/download/v2.2.0/Heronite-Portable-x86_64.zip",
+    "hash": "986205dc751154e4b4337d70c218391b0b28385d233ae254e21f5744ee39a58f",
     "extract_dir": "Heronite",
     "shortcuts": [
         [
