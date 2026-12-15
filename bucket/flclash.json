@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/concord-net/FlClash",
     "description": "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.",
-    "version": "0.9.5",
+    "version": "0.9.6",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-portable.zip",
-    "hash": "22a8ea30a54240dd16722f2e3b02015e5758a0c5e200eb53632c468db88ab93c",
+    "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-portable.zip",
+    "hash": "e97f6081abb32f0ea2b9ad5a3ceb960d4b12fea7708e2df353f9a1f760826ddd",
     "shortcuts": [
         [
             "FlClash.exe",
