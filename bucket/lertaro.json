@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/lertaro/lertaro",
     "description": "一款基于 .NET 10.0 (WPF) 开发的超轻量、极速且高度可扩展的 Windows 桌面全局搜索与效率启动工具",
-    "version": "5.14.7",
+    "version": "5.14.8",
     "license": "MIT",
-    "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.7/Lertaro-Portable.zip",
-    "hash": "355dfc71fe7e36368862b33c142badce97a338069542f22f14f6f09ee9210124",
+    "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.8/Lertaro-Portable.zip",
+    "hash": "3f12eab42b9c22ad10020348defc6499ffc13ef86160c209af25f5792a065d48",
     "extract_dir": "Lertaro",
     "shortcuts": [
         [
