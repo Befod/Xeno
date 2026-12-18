@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/skydevil88/XboxDownload",
     "description": "Xbox下载助手",
-    "version": "3.0.0.73",
+    "version": "3.0.0.75",
     "license": "Unlicense",
-    "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.0.73/XboxDownload-windows-x64.zip",
-    "hash": "da5201622a2b259e27a6e2dfdc1b7f2bc219980eccd9048816579021bd26b423",
+    "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.0.75/XboxDownload-windows-x64.zip",
+    "hash": "5e1c5e5fdb23139f47d421c8e47149eaa69e987fdc20a10d1de756dcd4db1539",
     "extract_dir": "XboxDownload-windows-x64",
     "shortcuts": [
         [
