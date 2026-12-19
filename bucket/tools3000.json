@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/yuan278501381/Tools3000",
     "description": "Lightweight native Windows all-in-one productivity suite: instant NTFS file & content search, QuickLook, screenshot markup, scrolling capture, offline OCR, screen recorder with auto-zoom Studio, and global mouse gestures.",
-    "version": "1.7.8",
+    "version": "1.7.9",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/yuan278501381/Tools3000/releases/download/v1.7.8/Tools3000-v1.7.8-win-x64-portable.zip",
-    "hash": "22fd907cf59f3edc5ce91f6c9f8212d2c8a91865aefe33625e36ffd762e2545e",
+    "url": "https://github.com/yuan278501381/Tools3000/releases/download/v1.7.9/Tools3000-v1.7.9-win-x64-portable.zip",
+    "hash": "15580a9680146abc32b845e9532076b6cb8cb87acc1e3fbf6949f97d85ebb3de",
     "shortcuts": [
         [
             "Tools3000.exe",
