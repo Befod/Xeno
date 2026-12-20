@@ -13,7 +13,10 @@
         ]
     ],
     "persist": "QcClipData",
-    "checkver": "github",
+    "checkver": {
+        "url": "https://github.com/mosheng1/QcClip/releases",
+        "regex": "/releases/tag/v([\\d.]+-beta\\.\\d+)"
+    },
     "autoupdate": {
         "url": "https://github.com/mosheng1/QcClip/releases/download/v$version/QcClip_$version_x64-portable.zip"
     }

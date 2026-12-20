@@ -1,5 +1,5 @@
 {
-    "homepage": "https://mousetroke.com/",
+    "homepage": "https://github.com/eiaao/mousetroke",
     "description": "Windows 鼠标手势工具，支持自定义手势、应用规则和动作。",
     "version": "0.4.7",
     "license": "MIT",
