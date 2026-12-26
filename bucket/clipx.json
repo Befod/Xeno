@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/chaojimct/clipx",
     "description": "轻量级 Windows 剪贴板历史工具",
-    "version": "0.12.0",
+    "version": "0.13.1",
     "license": "MIT",
-    "url": "https://github.com/chaojimct/clipx/releases/download/v0.12.0/clipx-0.12.0-setup.exe",
-    "hash": "8dce929a12a345828d4a46100fb89a5c5089fa347ca54a15d3be85d3ec63f431",
+    "url": "https://github.com/chaojimct/clipx/releases/download/v0.13.1/clipx-0.13.1-setup.exe",
+    "hash": "f102846481532722ae15edc7701a1460eae0b7d0d2874d97719e1ed84ba8a825",
     "innosetup": true,
     "shortcuts": [
         [
