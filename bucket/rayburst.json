@@ -11,7 +11,13 @@
             "Rayburst"
         ]
     ],
-    "bin": "aria2-next.exe",
+    "bin": [
+        "aria2-next.exe",
+        [
+            "aria2-next.exe",
+            "aria2c"
+        ]
+    ],
     "post_install": "Remove-Item \"$dir\\$*\" -Force -Recurse",
     "checkver": "github",
     "autoupdate": {
