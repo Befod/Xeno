@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/irori-app/irori",
     "description": "Every game you own, around one fire: Epic Games, GOG, Amazon Games, itch.io and emulators",
-    "version": "1.7.0",
+    "version": "1.7.1",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/irori-app/irori/releases/download/v1.7.0/Irori-1.7.0-windows.zip",
-    "hash": "872d3118e1e119a0e26a4c93b1e4f76090defbe8ff15a7eafe3c09053b52ded5",
+    "url": "https://github.com/irori-app/irori/releases/download/v1.7.1/Irori-1.7.1-windows.zip",
+    "hash": "90fbebe51f443e4c15e69c0ddbfe4052a2a10e18e0837fdf463af4ff0d0e1f8e",
     "extract_dir": "Irori",
     "bin": "irori.exe",
     "shortcuts": [
