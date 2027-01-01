@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/imfile-io/imfile-desktop",
     "description": "A full-featured download manager.",
-    "version": "2.3.5",
+    "version": "2.3.8",
     "license": "MIT",
-    "url": "https://github.com/imfile-io/imfile-desktop/releases/download/v2.3.5/imFile-2.3.5-x64.zip",
-    "hash": "d311251d81a20f697c9b66e120ac8a5bcc3da0104862970b329c3c682dfc7b28",
+    "url": "https://github.com/imfile-io/imfile-desktop/releases/download/v2.3.8/imFile-2.3.8-x64.zip",
+    "hash": "8ecc3a1b7fc89cc31572d249e59efb4b195e5273b40045853c68be3336748116",
     "shortcuts": [
         [
             "imFile.exe",
