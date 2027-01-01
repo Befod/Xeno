@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/appshubcc/Bettbox",
     "description": "Another Better Mihomo Client",
-    "version": "1.20.6",
+    "version": "1.20.7",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.6/Bettbox-1.20.6-windows-amd64-standard-setup.exe",
-    "hash": "9a4a8a9bc699ca79db6abd69c15e400a20708b18f20a5dbf8f20a672c387517e",
+    "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.7/Bettbox-1.20.7-windows-amd64-standard-setup.exe",
+    "hash": "592513ac5517fd6312ac46947210267253a5da969d9ad495e95150161922f92f",
     "innosetup": true,
     "shortcuts": [
         [
