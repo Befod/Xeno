@@ -3,8 +3,8 @@
     "description": "极速看图，不止于快。",
     "version": "3.6.0",
     "license": "Freeware",
-    "url": "https://rj.lovestu.com/api/v1/release-files/271/download#/dl.7z",
-    "hash": "",
+    "url": "https://rj.lovestu.com/api/v1/release-files/271/download#/dl.zip",
+    "hash": "ec92e91b3db3e163db778576580035c8b460667dfd4e9dc944675b9a7620618b",
     "extract_dir": "GuoheViewPortable",
     "shortcuts": [
         [
@@ -17,11 +17,11 @@
         "plugins"
     ],
     "checkver": {
-        "url": "https://rj.lovestu.com/download/gh_view",
+        "url": "https://rj.lovestu.com/download/gh_view?channel=stable",
         "regex": "\"version\":\"([\\d.]+)\",\"version_code\":(\\d+)[\\s\\S]*?\"id\":(\\d+),\"name\":\"[^\"]*便携版\\.zip\"",
         "replace": "$1"
     },
     "autoupdate": {
-        "url": "https://rj.lovestu.com/api/v1/release-files/$match3/download#/dl.7z"
+        "url": "https://rj.lovestu.com/api/v1/release-files/$match3/download#/dl.zip"
     }
 }
