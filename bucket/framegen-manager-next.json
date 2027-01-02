@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/XiaoQAQ10086/FrameGen-Manager-Next",
     "description": "一键为英伟达 20 / 30 系显卡用户部署帧生成及 DLSS5。",
-    "version": "2.8.1",
+    "version": "2.8.3",
     "license": "MIT",
-    "url": "https://github.com/XiaoQAQ10086/FrameGen-Manager-Next/releases/download/v2.8.1/FrameGenManagerNext-2.8.1-win-Setup.exe",
-    "hash": "354ccba33ae3a0fb87ab13914cde2d1973ec3dfbce8376c9f7c84a0765b5dc44",
+    "url": "https://github.com/XiaoQAQ10086/FrameGen-Manager-Next/releases/download/v2.8.3/FrameGenManagerNext-2.8.3-win-Setup.exe",
+    "hash": "a3a9ffc54c7731e8cfc549ce686ca102cdf1c8556adf38c24a065c424b404221",
     "innosetup": true,
     "shortcuts": [
         [
